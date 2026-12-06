@@ -212,9 +212,10 @@ html[dir=rtl] .bleed::after{background:linear-gradient(-90deg,rgba(15,13,11,.72)
 .bleed p{max-width:40ch;color:rgba(245,240,232,.8);margin:22px 0 34px}
 
 /* ugc + reviews */
-.ugc{display:grid;grid-template-columns:minmax(0,260px) minmax(0,260px) minmax(0,460px);gap:clamp(14px,2vw,28px);align-items:stretch}
+.ugc{display:grid;grid-template-columns:minmax(0,260px) minmax(0,260px) minmax(0,460px);gap:clamp(14px,2vw,28px);align-items:start}
+.ugc .rev{align-self:stretch}
 .ugc figure{margin:0;position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--paper-2)}
-.ugc figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.ugc figure img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform-origin:50% 100%;transition:transform 1.4s var(--ease)}
 .ugc figure:hover img{transform:scale(1.05)}
 .ugc figcaption{position:absolute;bottom:14px;inset-inline-start:14px;background:var(--card);padding:5px 12px;font-size:12px;color:var(--ink)}
 .rev{display:flex;flex-direction:column;justify-content:space-between;background:var(--card);border:1px solid var(--line);padding:clamp(26px,3vw,44px)}

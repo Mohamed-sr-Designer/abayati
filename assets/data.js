@@ -64,8 +64,8 @@ window.AB = (function () {
   ];
 
   var reviews = [
-    { q: { ar: 'العباية أجمل من الصور بجد، الخامة ممتازة وناعمة والتقفيل شيك جدًا. أكيد مش آخر تعامل.', en: 'Honestly prettier than the photos. The fabric is soft and excellent and the finishing is so neat. Definitely ordering again.' }, n: { ar: 'سارة — القاهرة', en: 'Sara — Cairo' } },
-    { q: { ar: 'كنت قلقة من الطلب أونلاين، لكن العباية وصلت زي ما توقعت بالظبط، والمقاس مظبوط والخامة تحفة.', en: 'I was nervous ordering online, but it arrived exactly as I expected. The size was right and the fabric is gorgeous.' }, n: { ar: 'منة — الجيزة', en: 'Menna — Giza' } }
+    { q: { ar: 'العباية أجمل من الصور بجد، الخامة ممتازة وناعمة والتقفيل شيك جدًا. أكيد مش آخر تعامل.', en: 'Honestly prettier than the photos. The fabric is soft and excellent and the finishing is so neat. Definitely ordering again.' }, n: { ar: 'سارة — القاهرة', en: 'Sara — Cairo' }, img: 'ugc2' },
+    { q: { ar: 'كنت قلقة من الطلب أونلاين، لكن العباية وصلت زي ما توقعت بالظبط، والمقاس مظبوط والخامة تحفة.', en: 'I was nervous ordering online, but it arrived exactly as I expected. The size was right and the fabric is gorgeous.' }, n: { ar: 'منة — الجيزة', en: 'Menna — Giza' }, img: 'ugc1' }
   ];
 
   var governorates = ['القاهرة', 'الجيزة', 'الإسكندرية', 'القليوبية', 'الشرقية', 'الدقهلية', 'الغربية', 'المنوفية', 'البحيرة', 'كفر الشيخ', 'دمياط', 'بورسعيد', 'الإسماعيلية', 'السويس', 'الفيوم', 'بني سويف', 'المنيا', 'أسيوط', 'سوهاج', 'قنا', 'الأقصر', 'أسوان', 'البحر الأحمر', 'مطروح', 'الوادي الجديد', 'شمال سيناء', 'جنوب سيناء'];

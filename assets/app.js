@@ -193,7 +193,7 @@
     '<section class="sec" id="reviews"><div class="wrap">' +
       '<div class="sec__hd"><div><span class="kicker rv">' + T('ugc_k') + '</span><h2 class="disp h2 rv">' + T('reviews_t') + '</h2></div></div>' +
       '<div class="ugc">' +
-        '<figure class="rv"><img src="' + D.IMG.ugc2 + '" alt="" loading="lazy"><figcaption>' + T('ugc_t') + '</figcaption></figure>' +
+        '<figure class="rv" id="revf"><img src="' + D.IMG[D.reviews[0].img] + '" alt="" loading="lazy"><figcaption id="revc"></figcaption></figure>' +
         '<div class="rev rv" style="transition-delay:90ms">' + stars() + '<p class="rev__q" id="revq"></p><div class="rev__f"><span class="rev__n" id="revn"></span><div class="rev__nav"><button data-rev="-1" aria-label="prev">' + ico('right', 'flip') + '</button><button data-rev="1" aria-label="next">' + ico('left', 'flip') + '</button></div></div></div>' +
       '</div>' +
     '</div></section>' +
@@ -392,12 +392,13 @@
     return true;
   }
   function rev(step) {
-    var q = $('#revq'), n = $('#revn'); if (!q) return;
+    var q = $('#revq'), n = $('#revn'), f = $('#revf'); if (!q) return;
     revI = (revI + step + D.reviews.length) % D.reviews.length;
     var r = D.reviews[revI];
-    if (!step) { q.textContent = '“' + L(r.q) + '”'; n.textContent = L(r.n); return; }
-    q.classList.add('out');
-    setTimeout(function () { q.textContent = '“' + L(r.q) + '”'; n.textContent = L(r.n); q.classList.remove('out'); }, 450);
+    var paint = function () { q.textContent = '“' + L(r.q) + '”'; n.textContent = L(r.n); if (f) { $('img', f).src = D.IMG[r.img]; $('#revc').textContent = L(r.n).split(' — ')[0]; } };
+    if (!step) { paint(); return; }
+    q.classList.add('out'); if (f) f.classList.add('out');
+    setTimeout(function () { paint(); q.classList.remove('out'); if (f) f.classList.remove('out'); }, 450);
   }
   var pd = { size: null, q: 1, img: 0 };
   function productInit() {

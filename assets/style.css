@@ -212,7 +212,11 @@ html[dir=rtl] .bleed::after{background:linear-gradient(-90deg,rgba(15,13,11,.72)
 .bleed p{max-width:40ch;color:rgba(245,240,232,.8);margin:22px 0 34px}
 
 /* ugc + reviews */
-.ugc{display:grid;grid-template-columns:minmax(0,340px) minmax(0,560px);gap:clamp(14px,2vw,28px);align-items:start}
+.ugc{display:grid;grid-template-columns:minmax(0,340px) minmax(0,560px);justify-content:center;gap:clamp(14px,2vw,28px);align-items:start}
+#reviews .sec__hd{justify-content:center;text-align:center}
+#reviews .sec__hd .kicker{justify-content:center}
+#revf img{transition:opacity .45s var(--ease),transform 1.4s var(--ease)}
+#revf.out img{opacity:0}
 .ugc .rev{align-self:stretch}
 .ugc figure{margin:0;position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--paper-2)}
 .ugc figure img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform-origin:50% 100%;transition:transform 1.4s var(--ease)}

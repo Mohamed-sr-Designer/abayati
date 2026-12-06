@@ -126,7 +126,6 @@
         '<div><h4>' + T('nav_about') + '</h4><ul><li><a href="#/about">' + T('about_k') + '</a></li><li><a href="#/saved">' + T('saved') + '</a></li></ul></div>' +
       '</div>' +
       '<div class="ftr__bot"><span>© ' + new Date().getFullYear() + ' Abayati · عبايتي — ' + T('rights') + '</span><span>' + T('trust1') + ' · ' + T('trust3') + '</span></div>' +
-      '<div class="ftr__mark" aria-hidden="true">Abayati</div>' +
     '</div></footer>';
   }
 

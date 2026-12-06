@@ -193,9 +193,8 @@
     '<section class="sec" id="reviews"><div class="wrap">' +
       '<div class="sec__hd"><div><span class="kicker rv">' + T('ugc_k') + '</span><h2 class="disp h2 rv">' + T('reviews_t') + '</h2></div></div>' +
       '<div class="ugc">' +
-        '<figure class="rv"><img src="' + D.IMG.ugc1 + '" alt="" loading="lazy"><figcaption>' + T('ugc_t') + '</figcaption></figure>' +
-        '<figure class="rv" style="transition-delay:90ms"><img src="' + D.IMG.ugc2 + '" alt="" loading="lazy"><figcaption>' + T('ugc_t') + '</figcaption></figure>' +
-        '<div class="rev rv" style="transition-delay:180ms">' + stars() + '<p class="rev__q" id="revq"></p><div class="rev__f"><span class="rev__n" id="revn"></span><div class="rev__nav"><button data-rev="-1" aria-label="prev">' + ico('right', 'flip') + '</button><button data-rev="1" aria-label="next">' + ico('left', 'flip') + '</button></div></div></div>' +
+        '<figure class="rv"><img src="' + D.IMG.ugc2 + '" alt="" loading="lazy"><figcaption>' + T('ugc_t') + '</figcaption></figure>' +
+        '<div class="rev rv" style="transition-delay:90ms">' + stars() + '<p class="rev__q" id="revq"></p><div class="rev__f"><span class="rev__n" id="revn"></span><div class="rev__nav"><button data-rev="-1" aria-label="prev">' + ico('right', 'flip') + '</button><button data-rev="1" aria-label="next">' + ico('left', 'flip') + '</button></div></div></div>' +
       '</div>' +
     '</div></section>' +
     club();

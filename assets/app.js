@@ -157,7 +157,7 @@
     document.body.classList.add('has-hero');
     return '' +
     '<section class="hero">' +
-      '<div class="hero__media"><picture><source media="(max-width:700px)" srcset="' + D.IMG.secHeroM + '"><img src="' + D.IMG.secHero + '" alt="" fetchpriority="high" width="1376" height="768"></picture></div>' +
+      '<div class="hero__media"><picture><source media="(max-width:700px)" srcset="' + D.IMG.secHeroM + '?v=4"><img src="' + D.IMG.secHero + '?v=4" alt="" fetchpriority="high" width="1376" height="768"></picture></div>' +
       '<div class="wrap hero__in">' +
         '<span class="kicker hero__k rv" style="--d:0">' + T('hero_kicker') + '</span>' +
         '<h1 class="disp split">' + splitWords(T('hero_t1')) + '<em>' + splitWords(T('hero_t2')) + '</em></h1>' +
@@ -186,7 +186,7 @@
         '<dl class="specs rv">' + D.specs.map(function (s) { return '<div><dt>' + L(s.k) + '</dt><dd>' + L(s.v) + '</dd></div>'; }).join('') + '</dl>' +
         '<a class="btn rv" href="#/p/' + P[0].slug + '">' + L(P[0].name) + ico('arrow', 'flip') + '</a></div>' +
     '</div></section>' +
-    '<section class="bleed"><img data-par=".12" src="' + D.IMG.secNile + '" alt="" loading="lazy"><div class="bleed__in">' +
+    '<section class="bleed"><img src="' + D.IMG.secNile + '?v=4" alt="" loading="lazy"><div class="bleed__in">' +
       '<span class="kicker rv" style="color:#E0C38C">' + T('bleed_k') + '</span><h2 class="disp rv" style="margin-top:14px">' + T('bleed_t') + '</h2><p class="rv">' + T('bleed_p') + '</p>' +
       '<div class="rv"><a class="btn btn--light" href="#/shop">' + T('hero_cta') + ico('arrow', 'flip') + '</a></div>' +
     '</div></section>' +

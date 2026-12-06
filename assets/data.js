@@ -14,7 +14,7 @@ window.AB = (function () {
     ugc2: img('1795201525453132277', 'jpeg'),
     banner: img('1796293711993413905'),
     /* Section imagery generated with Google Flow (mood only, not product shots) */
-    secHero: 'images/hero.jpg', secHeroM: 'images/hero-m.jpg', secNile: 'images/nile.jpg', secCraft: 'images/craft.jpg', secAtelier: 'images/atelier.jpg'
+    secHero: 'images/hero.jpg', secHeroM: 'images/hero-m.jpg', secNile: 'images/nile.jpg', secCraft: 'images/craft.jpg?v=4', secAtelier: 'images/atelier.jpg?v=4'
   };
 
   var products = [

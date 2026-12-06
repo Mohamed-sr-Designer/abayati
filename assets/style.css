@@ -520,3 +520,5 @@ html[dir=rtl] .fld select{background-position:22px 27px,17px 27px}
 .info__rate:hover span{color:var(--ink)}
 /* generated section images have the subject on the left: mirror them in LTR so text never covers her */
 html[dir=ltr] .hero__media img,html[dir=ltr] .bleed img{scale:-1 1}
+/* customer selfie is shot wider than the other photo: zoom it so both people read at the same scale */
+.ugc figure:nth-child(2) img{scale:1.32;transform-origin:50% 0;object-position:50% 12%}

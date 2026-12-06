@@ -12,7 +12,9 @@ window.AB = (function () {
     sleeve: img('1795184545326495464'),      // satin cuff close-up
     ugc1: img('1795201495980546855', 'jpeg'),
     ugc2: img('1795201525453132277', 'jpeg'),
-    banner: img('1796293711993413905')
+    banner: img('1796293711993413905'),
+    /* Section imagery generated with Google Flow (mood only, not product shots) */
+    secHero: 'images/hero.jpg', secHeroM: 'images/hero-m.jpg', secNile: 'images/nile.jpg', secCraft: 'images/craft.jpg', secAtelier: 'images/atelier.jpg'
   };
 
   var products = [
@@ -82,6 +84,7 @@ window.AB = (function () {
       sale_k: 'الجمعة البيضاء', sale_t: 'الخصم ينتهي خلال', d: 'يوم', h: 'ساعة', m: 'دقيقة', s: 'ثانية',
       new_k: 'وصل حديثًا', new_t: 'العبايات', view_all: 'عرض الكل',
       craft_k: 'الخامة والتفاصيل', craft_t: 'تطريز هادئ، وخامة تتكلم عن نفسها', craft_p: 'نختار الكريب السعودي لملمسه المميز وانسيابيته. وزن 1 كجم يمنح العباية قوامًا ثابتًا لا يلتصق ولا يفقد شكله، والتطريز على الأكمام والطرحة يضيف لمسة لا تحتاج إلى مبالغة.',
+      bleed_k: 'من القاهرة', bleed_t: 'صُمّمت لإيقاع يومك', bleed_p: 'من مشوار الصبح لعزومة المساء، عباية واحدة بقصّة هادئة وخامة تتحرك معكِ بخفة.',
       ugc_k: 'عبايتي عليكِ', ugc_t: 'من عميلاتنا', reviews_t: 'ماذا تقول عميلاتنا',
       club_t: 'كوني أول من يعرف', club_p: 'تصميمات جديدة وعروض خاصة تصلك قبل الجميع.', club_ph: 'رقم الموبايل أو البريد الإلكتروني', club_btn: 'اشتركي', club_ok: 'تم الاشتراك. شكرًا لكِ!',
       foot_tag: 'لأن أناقتك تستحق التميز.', foot_shop: 'تسوّقي', foot_help: 'مساعدة', foot_ship: 'الشحن والتوصيل', foot_returns: 'الاستبدال والاسترجاع', foot_size: 'دليل المقاسات', foot_contact: 'تواصلي معنا', rights: 'جميع الحقوق محفوظة',
@@ -108,6 +111,7 @@ window.AB = (function () {
       sale_k: 'White Friday', sale_t: 'The offer ends in', d: 'days', h: 'hrs', m: 'min', s: 'sec',
       new_k: 'Just in', new_t: 'The abayas', view_all: 'View all',
       craft_k: 'Fabric & detail', craft_t: 'Quiet embroidery, a fabric that speaks for itself', craft_p: 'We choose Saudi crepe for its hand and its drape. At 1 kg the abaya keeps its shape without clinging, and embroidery on the sleeves and tarha adds a touch that never needs to shout.',
+      bleed_k: 'From Cairo', bleed_t: 'Made for the rhythm of your day', bleed_p: 'From the morning errand to the evening gathering, one abaya with a quiet cut and a fabric that moves lightly with you.',
       ugc_k: 'Abayati on you', ugc_t: 'From our customers', reviews_t: 'What our customers say',
       club_t: 'Be the first to know', club_p: 'New designs and private offers, before anyone else.', club_ph: 'Mobile number or email', club_btn: 'Join', club_ok: 'You are in. Thank you!',
       foot_tag: 'Because your elegance deserves to stand out.', foot_shop: 'Shop', foot_help: 'Help', foot_ship: 'Shipping & delivery', foot_returns: 'Exchanges & returns', foot_size: 'Size guide', foot_contact: 'Contact us', rights: 'All rights reserved',

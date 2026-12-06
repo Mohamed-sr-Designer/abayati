@@ -157,7 +157,7 @@
     document.body.classList.add('has-hero');
     return '' +
     '<section class="hero">' +
-      '<div class="hero__media"><img src="' + D.IMG.hero + '" alt="' + esc(L(P[0].name)) + '" fetchpriority="high"></div>' +
+      '<div class="hero__media"><picture><source media="(max-width:700px)" srcset="' + D.IMG.secHeroM + '"><img src="' + D.IMG.secHero + '" alt="" fetchpriority="high" width="1376" height="768"></picture></div>' +
       '<div class="wrap hero__in">' +
         '<span class="kicker hero__k rv" style="--d:0">' + T('hero_kicker') + '</span>' +
         '<h1 class="disp split">' + splitWords(T('hero_t1')) + '<em>' + splitWords(T('hero_t2')) + '</em></h1>' +
@@ -181,14 +181,14 @@
       '<a class="btn btn--light rv" href="#/shop">' + T('hero_cta') + ico('arrow', 'flip') + '</a>' +
     '</div></section>' : '') +
     '<section class="sec" id="craft"><div class="wrap ed">' +
-      '<div class="ed__wrap rv"><div class="ed__m"><img data-par=".08" src="' + D.IMG.embroidery + '" alt="' + T('craft_k') + '" loading="lazy"></div><div class="ed__m2"><img src="' + D.IMG.sleeve + '" alt="" loading="lazy"></div></div>' +
+      '<div class="ed__wrap rv"><div class="ed__m"><img data-par=".08" src="' + D.IMG.secCraft + '" alt="' + T('craft_k') + '" loading="lazy"></div><div class="ed__m2"><img src="' + D.IMG.embroidery + '" alt="" loading="lazy"></div></div>' +
       '<div><span class="kicker rv">' + T('craft_k') + '</span><h2 class="disp h2 rv" style="margin-top:14px">' + T('craft_t') + '</h2><p class="lead rv">' + T('craft_p') + '</p>' +
         '<dl class="specs rv">' + D.specs.map(function (s) { return '<div><dt>' + L(s.k) + '</dt><dd>' + L(s.v) + '</dd></div>'; }).join('') + '</dl>' +
         '<a class="btn rv" href="#/p/' + P[0].slug + '">' + L(P[0].name) + ico('arrow', 'flip') + '</a></div>' +
     '</div></section>' +
-    '<section class="bleed"><img data-par=".12" src="' + D.IMG.noirLife + '" alt="' + esc(L(P[1].name)) + '" loading="lazy"><div class="bleed__in">' +
-      '<span class="kicker rv" style="color:#E0C38C">' + L(P[1].tag) + '</span><h2 class="disp rv" style="margin-top:14px">' + L(P[1].name) + '</h2><p class="rv">' + L(P[1].short) + '</p>' +
-      '<div class="rv"><a class="btn btn--light" href="#/p/' + P[1].slug + '">' + T('buy') + ' — ' + fmt(P[1].price) + ' ' + T('egp') + '</a></div>' +
+    '<section class="bleed"><img data-par=".12" src="' + D.IMG.secNile + '" alt="" loading="lazy"><div class="bleed__in">' +
+      '<span class="kicker rv" style="color:#E0C38C">' + T('bleed_k') + '</span><h2 class="disp rv" style="margin-top:14px">' + T('bleed_t') + '</h2><p class="rv">' + T('bleed_p') + '</p>' +
+      '<div class="rv"><a class="btn btn--light" href="#/shop">' + T('hero_cta') + ico('arrow', 'flip') + '</a></div>' +
     '</div></section>' +
     '<section class="sec" id="reviews"><div class="wrap">' +
       '<div class="sec__hd"><div><span class="kicker rv">' + T('ugc_k') + '</span><h2 class="disp h2 rv">' + T('reviews_t') + '</h2></div></div>' +
@@ -264,7 +264,7 @@
   V.about = function () {
     return '<div class="wrap ab"><div><span class="kicker rv">' + T('about_k') + '</span><h1 class="disp h2 rv" style="margin:14px 0 22px">' + T('about_t') + '</h1><p class="rv">' + T('about_p1') + '</p><p class="rv">' + T('about_p2') + '</p>' +
       '<dl class="specs rv" style="margin-top:30px">' + D.specs.map(function (s) { return '<div><dt>' + L(s.k) + '</dt><dd>' + L(s.v) + '</dd></div>'; }).join('') + '</dl><a class="btn rv" href="#/shop">' + T('hero_cta') + '</a></div>' +
-      '<img class="rv" src="' + D.IMG.layanStudio + '" alt="" loading="lazy"></div>' + club();
+      '<img class="rv" src="' + D.IMG.secAtelier + '" alt="" loading="lazy"></div>' + club();
   };
 
   V.checkout = function () {

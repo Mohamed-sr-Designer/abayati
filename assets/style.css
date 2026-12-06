@@ -106,9 +106,10 @@ body.has-hero .hdr.solid{top:0}
 /* hero */
 .hero{position:relative;height:86svh;min-height:560px;max-height:860px;margin-top:-36px;color:#F5F0E8;overflow:hidden;background:#1a1612}
 .hero__media{position:absolute;inset:0}
-.hero__media img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:scale(1.08);animation:heroIn 2.4s var(--ease) .3s forwards;will-change:transform}
+.hero__media picture{display:contents}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:28% 40%;transform:scale(1.08);animation:heroIn 2.4s var(--ease) .3s forwards;will-change:transform}
 @keyframes heroIn{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(15,13,11,.82) 0%,rgba(15,13,11,.35) 42%,rgba(15,13,11,.05) 70%),linear-gradient(to var(--side,left),rgba(15,13,11,.55),transparent 60%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(15,13,11,.7) 0%,rgba(15,13,11,.2) 45%,rgba(15,13,11,.08) 75%),linear-gradient(to var(--side,left),rgba(15,13,11,.78) 0%,rgba(15,13,11,.45) 38%,transparent 66%)}
 html[dir=rtl] .hero::after{--side:left}
 html[dir=ltr] .hero::after{--side:right}
 .hero__in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(48px,9vh,110px)}
@@ -203,9 +204,9 @@ html[lang=ar] .specs dt{letter-spacing:0;font-size:13px}
 
 /* full-bleed quote image */
 .bleed{position:relative;height:min(68vh,580px);overflow:hidden;color:#F5F0E8}
-.bleed img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;object-position:50% 8%;will-change:transform}
-.bleed::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,13,11,.6),rgba(15,13,11,.05) 65%)}
-html[dir=rtl] .bleed::after{background:linear-gradient(-90deg,rgba(15,13,11,.6),rgba(15,13,11,.05) 65%)}
+.bleed img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;object-position:32% 50%;will-change:transform}
+.bleed::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,13,11,.72),rgba(15,13,11,.1) 62%)}
+html[dir=rtl] .bleed::after{background:linear-gradient(-90deg,rgba(15,13,11,.72),rgba(15,13,11,.1) 62%)}
 .bleed__in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
 .bleed h2{font-size:clamp(32px,4vw,58px);max-width:14ch}
 .bleed p{max-width:40ch;color:rgba(245,240,232,.8);margin:22px 0 34px}
@@ -466,6 +467,9 @@ html[dir=rtl] .fld select{background-position:22px 27px,17px 27px}
   .hdr__logo{width:52px;height:52px}
   .hdr__acts .hide-m{display:none}
   .hero{min-height:600px}
+  .hero__media img{object-position:50% 30%}
+  .hero::after{background:linear-gradient(to top,rgba(15,13,11,.85) 0%,rgba(15,13,11,.45) 45%,rgba(15,13,11,.05) 75%)}
+  .bleed img{object-position:28% 50%}
   .hero__side{display:none}
   .hero__cta .btn{flex:1;padding:0 14px}
   .trust__i{padding:20px 0;gap:12px;flex-direction:column;align-items:flex-start;border-inline-start:0}
@@ -513,3 +517,5 @@ html[dir=rtl] .fld select{background-position:22px 27px,17px 27px}
 .prv__i b{font-weight:500;color:var(--ink)}
 .prv__i p{margin:0}
 .info__rate:hover span{color:var(--ink)}
+/* generated section images have the subject on the left: mirror them in LTR so text never covers her */
+html[dir=ltr] .hero__media img,html[dir=ltr] .bleed img{scale:-1 1}
